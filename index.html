@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Creative World Feed</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="header-inner">
+        <div class="logo"><i class="ti ti-rss"></i> Creative Live Feed</div>
+      </div>
+    </header>
+
+    <main class="main">
+      <div class="feed-toolbar">
+        <p class="section-label"><i class="ti ti-rss"></i> ข่าวล่าสุดจากแหล่งข้อมูลครีเอทีฟ</p>
+        <select id="filter-region">
+          <option value="all">ทั้งหมด</option>
+          <option value="international">🌐 ต่างประเทศ</option>
+          <option value="thailand">🇹🇭 ไทย</option>
+        </select>
+      </div>
+      <div class="notice"><i class="ti ti-info-circle"></i> Live Feed รวมข่าวจาก Cannes Lions, AdAge, The Drum, Campaign Asia, Marketeer, Adman, Positioning และอื่นๆ</div>
+      <div class="rss-list" id="rss-list"></div>
+    </main>
+  </div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
